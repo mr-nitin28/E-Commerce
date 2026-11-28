@@ -1,0 +1,53 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# Next.js build output & caches
+/.next/
+/out/
+/build/
+next-env.d.ts
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & debug files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-debug.log*
+
+# Testing & coverage
+/coverage
+
+# Runtime uploads & local database dumps
+/private-uploads/
+/public/uploads/*
+!/public/uploads/.gitkeep
+*.sql
+!prisma/**/*.sql
+*.sqlite
+*.db
+
+# External design exports & assistant configuration
+/designs/
+CLAUDE.md
+AGENTS.md
+
+# Deployment & OS metadata
+.vercel
+.DS_Store
+Thumbs.db
+*.pem
